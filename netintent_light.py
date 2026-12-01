@@ -1,5 +1,5 @@
 """
-netintent_light.py (v7 — conflits détectés par le code ; garde-fous : adresses inconnues, hôte unique, autorisation d'une paire bloquée)
+netintent_light.py (v8 — conflits détectés par le code ; garde-fous : adresses inconnues, hôte unique, autorisation d'une paire bloquée ; fenêtre de mesure de la supervision portée de 5 à 10 s)
 ------------------------------------------------------
 Intégration légère ONOS + Ollama (llama3.2), inspirée de la méthodologie
 NetIntent (Hossain & Aljoby, IEEE OJ-COMS 2025, https://arxiv.org/abs/2507.14398).
@@ -1005,7 +1005,8 @@ def snapshot_bytes_sent():
     return snap
 
 
-def monitor_link_utilization(interval=5):
+# Fenêtre de mesure : 10 s (deux périodes de mise à jour des compteurs d'ONOS, portStatsPollFrequency = 5 s).
+def monitor_link_utilization(interval=10):
     print(f"Mesure du trafic reel sur {interval}s (deux releves de compteurs)...")
     links = get_infrastructure_links()
 
