@@ -5,25 +5,11 @@ Topologie personnalisee pour Mininet : 6 switches (dont r1/r2 qui jouent
 le role de switches d'agregation "routeurs"), 8 hotes -- tout pilote
 directement par ONOS via OpenFlow.
 
-Architecture (arbre) :
-              r1 --- r2
-             /  \\      \\  \\
-           s1   s2     s3   s4
-          / \\   / \\   / \\   / \\
-         h1 h2 h3 h4 h5 h6 h7 h8
+Toutes les adresses MAC, IP et les DPID des switches sont fixes
+explicitement pour rester stables d'un lancement a l'autre.
 
-r1 et r2 sont ici de simples switches OVS (pas des hosts Linux avec
-routage IP) : ONOS les pilote directement, exactement comme s1-s4.
-Comme il n'y a plus de routage L3 reel, tous les hotes sont places
-sur le MEME sous-reseau (10.0.0.0/24) -- la connectivite entre-eux
-passe entierement par le forwarding niveau 2 gere par ONOS a travers
-toute l'arborescence de switches.
-
-Toutes les adresses MAC et IP sont fixees explicitement pour rester
-stables d'un lancement a l'autre.
-
-Usage :
-    sudo python3 topo_8h_6s.py
+Bande passante fixee sur chaque lien pour permettre le calcul d'un vrai
+taux d'utilisation avec --monitor.
 """
 
 from mininet.net import Mininet
@@ -40,9 +26,6 @@ def build():
     net.addController('c0', controller=RemoteController, ip='127.0.0.1', port=6653)
 
     print("*** Ajout des 6 switches (s1-s4 + r1, r2 comme switches d'agregation)")
-    # DPID fixes explicitement pour eviter toute collision -- par defaut,
-    # Mininet derive le DPID en extrayant les chiffres du NOM du switch,
-    # donc 's1' et 'r1' obtenaient tous les deux le DPID '...0001' !
     s1 = net.addSwitch('s1', protocols='OpenFlow10', dpid='0000000000000001')
     s2 = net.addSwitch('s2', protocols='OpenFlow10', dpid='0000000000000002')
     s3 = net.addSwitch('s3', protocols='OpenFlow10', dpid='0000000000000003')
@@ -61,7 +44,6 @@ def build():
     h8 = net.addHost('h8', ip='10.0.0.18/24', mac='00:00:00:00:04:02')
 
     print("*** Creation des liens")
-    # Hotes <-> switches d'acces
     net.addLink(h1, s1, bw=100)
     net.addLink(h2, s1, bw=100)
     net.addLink(h3, s2, bw=100)
@@ -71,16 +53,11 @@ def build():
     net.addLink(h7, s4, bw=100)
     net.addLink(h8, s4, bw=100)
 
-    # Switches d'acces <-> switches d'agregation (r1, r2)
     net.addLink(s1, r1, bw=20)
     net.addLink(s2, r1, bw=20)
     net.addLink(s3, r2, bw=20)
     net.addLink(s4, r2, bw=20)
 
-    # Liaison backbone entre les deux switches d'agregation -- volontairement
-    # plus etroite (5 Mbps) : c'est le goulot d'etranglement le plus probable
-    # de cette topologie, deja identifie comme point de defaillance unique
-    # par --find-risks.
     net.addLink(r1, r2, bw=5)
 
     print("*** Demarrage du reseau")
