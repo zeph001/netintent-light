@@ -12,7 +12,7 @@ Travail de maîtrise de **Youcef Bouguerrouma**, École de technologie supérieu
 
 ## Base du travail
 
-Adaptation partielle de la méthode NetIntent : Hossain, M. K. et Aljoby, W. (2025), IEEE Open Journal of the Communications Society, https://arxiv.org/abs/2507.14398
+Adaptation partielle de la méthode NetIntent : Hossain, M. K. et Aljoby, W. (2025), IEEE Open Journal of the Communications Society, https://github.com/Muhammadkamrul/NetIntent
 
 
 ## Lancement
