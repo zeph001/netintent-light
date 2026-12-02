@@ -1,0 +1,41 @@
+partie,prompt,source,dest,demande,type,switch_propose,switch_attendu,juste,json_1er_essai,secondes
+1,origine,h1,h5,Bloque toute communication entre l'hôte 00:00:00:00:01:01 et l'hôte 00:00:00:00:03:01,FlowRule,of:0000000000000001,of:0000000000000001,True,True,97.6
+1,topologie,h1,h5,Bloque toute communication entre l'hôte 00:00:00:00:01:01 et l'hôte 00:00:00:00:03:01,FlowRule,of:0000000000000001,of:0000000000000001,True,True,32.5
+1,origine,h3,h7,Bloque toute communication entre l'hôte 00:00:00:00:02:01 et l'hôte 00:00:00:00:04:01,FlowRule,of:0000000000000001,of:0000000000000002,False,True,17.1
+1,topologie,h3,h7,Bloque toute communication entre l'hôte 00:00:00:00:02:01 et l'hôte 00:00:00:00:04:01,FlowRule,of:0000000000000002,of:0000000000000002,True,True,32.4
+1,origine,h5,h2,Bloque toute communication entre l'hôte 00:00:00:00:03:01 et l'hôte 00:00:00:00:01:02,FlowRule,of:0000000000000001,of:0000000000000003,False,True,17.1
+1,topologie,h5,h2,Bloque toute communication entre l'hôte 00:00:00:00:03:01 et l'hôte 00:00:00:00:01:02,FlowRule,of:0000000000000003,of:0000000000000003,True,True,25.2
+1,origine,h7,h4,Bloque toute communication entre l'hôte 00:00:00:00:04:01 et l'hôte 00:00:00:00:02:02,FlowRule,of:0000000000000001,of:0000000000000004,False,True,24.2
+1,topologie,h7,h4,Bloque toute communication entre l'hôte 00:00:00:00:04:01 et l'hôte 00:00:00:00:02:02,FlowRule,of:0000000000000004,of:0000000000000004,True,True,25.4
+1,origine,h2,h8,Bloque toute communication entre l'hôte 00:00:00:00:01:02 et l'hôte 00:00:00:00:04:02,FlowRule,of:0000000000000001,of:0000000000000001,True,True,17.6
+1,topologie,h2,h8,Bloque toute communication entre l'hôte 00:00:00:00:01:02 et l'hôte 00:00:00:00:04:02,FlowRule,of:0000000000000001,of:0000000000000001,True,True,27.9
+1,origine,h6,h3,Bloque toute communication entre l'hôte 00:00:00:00:03:02 et l'hôte 00:00:00:00:02:01,FlowRule,of:0000000000000003,of:0000000000000003,True,True,17.2
+1,topologie,h6,h3,Bloque toute communication entre l'hôte 00:00:00:00:03:02 et l'hôte 00:00:00:00:02:01,FlowRule,of:0000000000000003,of:0000000000000003,True,True,32.2
+1,origine,h4,h1,Bloque toute communication entre l'hôte 00:00:00:00:02:02 et l'hôte 00:00:00:00:01:01,FlowRule,of:0000000000000001,of:0000000000000002,False,True,17.0
+1,topologie,h4,h1,Bloque toute communication entre l'hôte 00:00:00:00:02:02 et l'hôte 00:00:00:00:01:01,FlowRule,of:0000000000000002,of:0000000000000002,True,True,25.2
+1,origine,h8,h5,Bloque toute communication entre l'hôte 00:00:00:00:04:02 et l'hôte 00:00:00:00:03:01,FlowRule,of:0000000000000004,of:0000000000000004,True,True,24.0
+1,topologie,h8,h5,Bloque toute communication entre l'hôte 00:00:00:00:04:02 et l'hôte 00:00:00:00:03:01,FlowRule,of:0000000000000004,of:0000000000000004,True,True,25.2
+1,origine,h1,h2,Bloque toute communication entre l'hôte 00:00:00:00:01:01 et l'hôte 00:00:00:00:01:02,FlowRule,of:0000000000000001,of:0000000000000001,True,True,24.2
+1,topologie,h1,h2,Bloque toute communication entre l'hôte 00:00:00:00:01:01 et l'hôte 00:00:00:00:01:02,FlowRule,of:0000000000000001,of:0000000000000001,True,True,25.2
+1,origine,h7,h8,Bloque toute communication entre l'hôte 00:00:00:00:04:01 et l'hôte 00:00:00:00:04:02,FlowRule,of:0000000000000001,of:0000000000000004,False,True,17.0
+1,topologie,h7,h8,Bloque toute communication entre l'hôte 00:00:00:00:04:01 et l'hôte 00:00:00:00:04:02,FlowRule,of:0000000000000004,of:0000000000000004,True,True,30.4
+2,origine,h3,h6,Je veux que 00:00:00:00:02:01 ne puisse plus parler à 00:00:00:00:03:02.,FlowRule,of:0000000000000001,of:0000000000000002,False,True,16.9
+2,topologie,h3,h6,Je veux que 00:00:00:00:02:01 ne puisse plus parler à 00:00:00:00:03:02.,FlowRule,of:0000000000000002,of:0000000000000002,True,True,32.1
+2,origine,h5,h1,Coupe la communication de 00:00:00:00:03:01 vers 00:00:00:00:01:01.,FlowRule,of:0000000000000001,of:0000000000000003,False,True,16.8
+2,topologie,h5,h1,Coupe la communication de 00:00:00:00:03:01 vers 00:00:00:00:01:01.,FlowRule,of:0000000000000003,of:0000000000000003,True,True,25.1
+2,origine,h7,h2,Empêche la machine 00:00:00:00:04:01 d'envoyer du trafic à 00:00:00:00:01:02.,FlowRule,of:0000000000000001,of:0000000000000004,False,True,24.3
+2,topologie,h7,h2,Empêche la machine 00:00:00:00:04:01 d'envoyer du trafic à 00:00:00:00:01:02.,FlowRule,of:0000000000000004,of:0000000000000004,True,True,25.4
+2,origine,h2,h5,Interdis à 00:00:00:00:01:02 de joindre 00:00:00:00:03:01.,FlowRule,of:0000000000000001,of:0000000000000001,True,True,23.7
+2,topologie,h2,h5,Interdis à 00:00:00:00:01:02 de joindre 00:00:00:00:03:01.,FlowRule,of:0000000000000001,of:0000000000000001,True,True,24.9
+2,origine,h4,h8,Block all traffic from 00:00:00:00:02:02 to 00:00:00:00:04:02.,FlowRule,of:0000000000000001,of:0000000000000002,False,True,16.7
+2,topologie,h4,h8,Block all traffic from 00:00:00:00:02:02 to 00:00:00:00:04:02.,FlowRule,of:0000000000000004,of:0000000000000002,False,True,32.1
+2,origine,h6,h1,"Stoppe les échanges entre 00:00:00:00:03:02 et 00:00:00:00:01:01, s'il te plaît.",FlowRule,of:0000000000000001,of:0000000000000003,False,True,17.1
+2,topologie,h6,h1,"Stoppe les échanges entre 00:00:00:00:03:02 et 00:00:00:00:01:01, s'il te plaît.",FlowRule,of:0000000000000003,of:0000000000000003,True,True,32.4
+2,origine,h8,h3,00:00:00:00:04:02 ne doit plus pouvoir contacter 00:00:00:00:02:01.,FlowRule,of:0000000000000002,of:0000000000000004,False,True,16.9
+2,topologie,h8,h3,00:00:00:00:04:02 ne doit plus pouvoir contacter 00:00:00:00:02:01.,FlowRule,of:0000000000000004,of:0000000000000004,True,True,24.9
+2,origine,h1,h7,Isole 00:00:00:00:01:01 de 00:00:00:00:04:01.,FlowRule,of:0000000000000001,of:0000000000000001,True,True,23.5
+2,topologie,h1,h7,Isole 00:00:00:00:01:01 de 00:00:00:00:04:01.,FlowRule,of:0000000000000001,of:0000000000000001,True,True,25.0
+2,origine,h5,h8,Fais en sorte que les paquets de 00:00:00:00:03:01 vers 00:00:00:00:04:02 soient rejetés.,FlowRule,of:0000000000000001,of:0000000000000003,False,True,26.5
+2,topologie,h5,h8,Fais en sorte que les paquets de 00:00:00:00:03:01 vers 00:00:00:00:04:02 soient rejetés.,FlowRule,of:0000000000000003,of:0000000000000003,True,True,25.5
+2,origine,h2,h4,"Pour des raisons de sécurité, ferme l'accès de 00:00:00:00:01:02 à 00:00:00:00:02:02.",FlowRule,of:0000000000000001,of:0000000000000001,True,True,17.1
+2,topologie,h2,h4,"Pour des raisons de sécurité, ferme l'accès de 00:00:00:00:01:02 à 00:00:00:00:02:02.",FlowRule,of:0000000000000002,of:0000000000000001,False,True,32.1
