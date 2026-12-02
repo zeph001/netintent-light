@@ -23,3 +23,18 @@ Code de la méthode originale : https://github.com/Muhammadkamrul/NetIntent
 3. Lancer une demande : `python3 netintent_light.py "<demande>"`
 
 Autres modes : `--stats`, `--find-blocked`, `--find-risks`, `--monitor`, `--unblock "<phrase avec 2 MAC>"`.
+
+## Scripts d'étude et résultats
+
+Ces scripts utilisent `netintent_light.py` sans le modifier. Ils se lancent dans la VM ONOS, avec la topologie Mininet démarrée (`pingall` à 0 %). Chaque étude écrit un fichier CSV avec les résultats bruts.
+
+| Fichier | Rôle | Résultats bruts |
+|---|---|---|
+| `etude_fenetre.py` | Compare des fenêtres de mesure de 2, 5 et 10 s sur un lien saturé (10 essais chacune) | `resultats_fenetre.csv` |
+| `etude_surveillance.py` | Mesure le délai de détection d'une saturation et les alertes pour des flux de 2, 3 et 3,4 Mbps | `resultats_surveillance.csv` |
+| `etude_prompt.py` | Compare le placement des règles proposé par le modèle avec le prompt d'origine et avec un prompt qui affiche la topologie lue dans ONOS (20 demandes) | `resultats_prompt.csv` |
+| `etude_demandes2.py` | Reformulations, autorisations et demandes ambiguës sur d'autres paires d'hôtes (10 cas) | `resultats_demandes2.csv` |
+| `essais_demandes.py` | Fonctions utilisées par `etude_demandes2.py` | |
+| `analyseur_simple.py` | Analyseur sans modèle (expressions régulières), point de comparaison | |
+
+Lancement, par exemple : `sudo -v` puis `python3 etude_surveillance.py`.
