@@ -1,0 +1,177 @@
+Intention : Bloque toute communication entre les hôtes 02:00:C0:A8:01:02 et 02:00:C0:A8:01:03
+
+[contexte=3, essai=1] OK
+
+JSON généré par le modèle en 112.5s :
+{
+  "type": "FlowRule",
+  "deviceId": "of:00004e3a6a8d5747",
+  "priority": 60,
+  "timeout": 0,
+  "isPermanent": true,
+  "selector": {
+    "criteria": [
+      {
+        "type": "ETH_SRC",
+        "mac": "02:00:C0:A8:01:02"
+      },
+      {
+        "type": "ETH_DST",
+        "mac": "02:00:C0:A8:01:03"
+      }
+    ]
+  },
+  "treatment": {
+    "instructions": []
+  }
+}
+
+Vérification des conflits sur of:00004e3a6a8d5747...
+Règles examinées : 0
+Vérification des conflits terminée en 0.01s
+Aucun conflit détecté.
+
+Statut ONOS : 201
+Règle de blocage trouvée sur of:00004e3a6a8d5747 (id=52917299261807467) -> suppression : statut 204
+Intention : Bloque toute communication entre les hôtes 02:00:C0:A8:01:02 et 02:00:C0:A8:01:03
+
+[contexte=3, essai=1] OK
+
+JSON généré par le modèle en 26.9s :
+{
+  "type": "FlowRule",
+  "deviceId": "of:00004e3a6a8d5747",
+  "priority": 60,
+  "timeout": 0,
+  "isPermanent": true,
+  "selector": {
+    "criteria": [
+      {
+        "type": "ETH_SRC",
+        "mac": "02:00:C0:A8:01:02"
+      },
+      {
+        "type": "ETH_DST",
+        "mac": "02:00:C0:A8:01:03"
+      }
+    ]
+  },
+  "treatment": {
+    "instructions": []
+  }
+}
+
+Vérification des conflits sur of:00004e3a6a8d5747...
+Règles examinées : 0
+Vérification des conflits terminée en 0.01s
+Aucun conflit détecté.
+
+Statut ONOS : 201
+Règle de blocage trouvée sur of:00004e3a6a8d5747 (id=52917299261807467) -> suppression : statut 204
+Intention : Bloque toute communication entre les hôtes 02:00:C0:A8:01:02 et 02:00:C0:A8:01:03
+
+[contexte=3, essai=1] OK
+
+JSON généré par le modèle en 19.4s :
+{
+  "type": "FlowRule",
+  "deviceId": "of:00004e3a6a8d5747",
+  "priority": 60,
+  "timeout": 0,
+  "isPermanent": true,
+  "selector": {
+    "criteria": [
+      {
+        "type": "ETH_SRC",
+        "mac": "02:00:C0:A8:01:02"
+      },
+      {
+        "type": "ETH_DST",
+        "mac": "02:00:C0:A8:01:03"
+      }
+    ]
+  },
+  "treatment": {
+    "instructions": []
+  }
+}
+
+Vérification des conflits sur of:00004e3a6a8d5747...
+Règles examinées : 0
+Vérification des conflits terminée en 0.00s
+Aucun conflit détecté.
+
+Statut ONOS : 201
+Règle de blocage trouvée sur of:00004e3a6a8d5747 (id=52917299261807467) -> suppression : statut 204
+Intention : Bloque toute communication entre les hôtes 02:00:C0:A8:01:02 et 02:00:C0:A8:01:03
+
+[contexte=3, essai=1] OK
+
+JSON généré par le modèle en 24.7s :
+{
+  "type": "FlowRule",
+  "deviceId": "of:00004e3a6a8d5747",
+  "priority": 60,
+  "timeout": 0,
+  "isPermanent": true,
+  "selector": {
+    "criteria": [
+      {
+        "type": "ETH_SRC",
+        "mac": "02:00:C0:A8:01:02"
+      },
+      {
+        "type": "ETH_DST",
+        "mac": "02:00:C0:A8:01:03"
+      }
+    ]
+  },
+  "treatment": {
+    "instructions": []
+  }
+}
+
+Vérification des conflits sur of:00004e3a6a8d5747...
+Règles examinées : 0
+Vérification des conflits terminée en 0.01s
+Aucun conflit détecté.
+
+Statut ONOS : 201
+Règle de blocage trouvée sur of:00004e3a6a8d5747 (id=52917299261807467) -> suppression : statut 204
+Intention : Bloque toute communication entre 02:00:C0:A8:01:02 et 02:00:C0:A8:01:03
+
+[contexte=3, essai=1] OK
+
+JSON généré par le modèle en 96.5s :
+{
+  "type": "FlowRule",
+  "deviceId": "of:00004e3a6a8d5747",
+  "priority": 60,
+  "timeout": 0,
+  "isPermanent": true,
+  "selector": {
+    "criteria": [
+      {
+        "type": "ETH_SRC",
+        "mac": "02:00:C0:A8:01:02"
+      },
+      {
+        "type": "ETH_DST",
+        "mac": "02:00:C0:A8:01:03"
+      }
+    ]
+  },
+  "treatment": {
+    "instructions": []
+  }
+}
+
+Vérification des conflits sur of:00004e3a6a8d5747...
+Règles examinées : 0
+Vérification des conflits terminée en 0.01s
+Aucun conflit détecté.
+
+Statut ONOS : 201
+OpenNebula : vmmmmmmm = 02:00:C0:A8:01:02 (192.168.1.2)
+OpenNebula : vm2 = 02:00:C0:A8:01:03 (192.168.1.3)
+Demande transmise au script : Bloque toute communication entre 02:00:C0:A8:01:02 et 02:00:C0:A8:01:03
