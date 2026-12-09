@@ -38,3 +38,16 @@ Ces scripts utilisent `netintent_light.py` sans le modifier. Ils se lancent dans
 | `analyseur_simple.py` | Analyseur sans modèle (expressions régulières), point de comparaison | |
 
 Lancement, par exemple : `sudo -v` puis `python3 etude_surveillance.py`.
+
+## Essais sur l'infrastructure Cloud (OpenNebula)
+
+Ces essais utilisent deux machines virtuelles créées par OpenNebula, branchées sur le pont Open vSwitch `br0` que commande ONOS (adresses 192.168.1.2 et 192.168.1.3). Ils n'utilisent pas Mininet et ne modifient pas `netintent_light.py`.
+
+| Fichier | Rôle | Résultats bruts |
+|---|---|---|
+| `essais_conflits_cloud.py` | Refait les six scénarios de détection de conflits sur le pont `br0` | `resultats_conflits_cloud.md` |
+| `nebula_noms.py` | Lit l'inventaire d'OpenNebula (lecture seule), remplace les noms des machines par leurs adresses MAC, puis appelle `netintent_light.py` | |
+| `essais_placement_cloud.py` | Dix demandes de blocage (règle non installée) sur deux ponts `br0` et `br1` reliés, une machine sur chacun ; compare le commutateur proposé par le modèle, le commutateur final et celui où ONOS situe la source | `resultats_placement_cloud.md` |
+| | Journal des demandes de blocage (cycles 2 à 5, puis une demande par noms) | `cycles_cloud.log` |
+
+Exemples : `python3 nebula_noms.py "Bloque toute communication entre vmmmmmmm et vm2"` puis `python3 nebula_noms.py --unblock "Débloque vmmmmmmm et vm2"`. Les identifiants d'OpenNebula sont demandés au clavier (ou variable `ONE_AUTH`).
